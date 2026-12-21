@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ky">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO -->
+    <title>Мобилдик колдонмолорду иштеп чыгуу — NM DEV</title>
+    <meta name="description"
+        content="iOS жана Android үчүн кроссплатформалык мобилдик колдонмолор — ачкыч менен. 10+ багыт: жеткирүү, такси, фитнес, медицина жана башкалар." />
+    <meta name="keywords" content="мобилдик колдонмолор, iOS, Android, Flutter, колдонмо иштеп чыгуу" />
+    <meta name="author" content="NM DEV" />
+    <link rel="canonical" href="https://nmdebug.com/ky/mobile.html" />
+
+    <!-- HREFLANG -->
+    <link rel="alternate" hreflang="ru" href="https://nmdebug.com/ru/mobile.html" />
+    <link rel="alternate" hreflang="en" href="https://nmdebug.com/en/mobile.html" />
+    <link rel="alternate" hreflang="ky" href="https://nmdebug.com/ky/mobile.html" />
+    <link rel="alternate" hreflang="x-default" href="https://nmdebug.com/ru/mobile.html" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Мобилдик колдонмолорду иштеп чыгуу — NM DEV" />
+    <meta property="og:description" content="iOS & Android колдонмолору — ачкыч менен." />
+    <meta property="og:image" content="https://nmdebug.com/assets/logo.png" />
+    <meta property="og:url" content="https://nmdebug.com/ky/mobile.html" />
+    <meta property="og:locale" content="ky_KG" />
+    <meta property="og:locale:alternate" content="ru_RU" />
+    <meta property="og:locale:alternate" content="en_US" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Мобилдик колдонмолорду иштеп чыгуу — NM DEV" />
+    <meta name="twitter:description" content="iOS & Android колдонмолору — ачкыч менен." />
+    <meta name="twitter:image" content="https://nmdebug.com/assets/logo.png" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/assets/logo.png" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/css/base.css" />
+    <link rel="stylesheet" href="/css/layout.css" />
+    <link rel="stylesheet" href="/css/components.css" />
+    <link rel="stylesheet" href="/css/pages.css" />
+    <link rel="stylesheet" href="/css/responsive.css" />
+</head>
+
+<body>
+    <div class="page-wrapper">
+        <div id="header-slot"></div>
+
+        <main class="main-content">
+            <section class="container">
+                <a href="/ky/index.html" class="back-btn">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="19" y1="12" x2="5" y2="12" />
+                        <polyline points="12 19 5 12 12 5" />
+                    </svg>
+                    <span>Артка</span>
+                </a>
+
+                <div class="page-header">
+                    <h1 class="page-header__title">Мобилдик колдонмолорду иштеп чыгуу</h1>
+                    <p class="page-header__subtitle">
+                        Кроссплатформалык мобилдик колдонмолорду түзөбүз
+                    </p>
+                </div>
+
+                <h2 class="section-title">Демо үчүн багытты тандаңыз</h2>
+
+                <div class="chips" id="mobileChips"></div>
+
+                <div class="phone-frame" id="phoneFrame">
+                    <div class="phone-frame__inner" id="phoneContent"></div>
+                </div>
+
+                <div class="actions">
+                    <a href="https://t.me/996551771108" target="_blank" rel="noopener"
+                        class="btn btn--telegram btn--lg btn--full">
+                        <span>Иштеп чыгуучу менен байланышуу</span>
+                    </a>
+                    <a href="https://wa.me/996551771108" target="_blank" rel="noopener"
+                        class="btn btn--whatsapp btn--lg btn--full">
+                        <span>WhatsApp'ка жазуу</span>
+                    </a>
+                    <a href="/ky/calculator.html?type=mobile" class="btn btn--cyan btn--lg btn--full">
+                        <span>Долбоор калькуляторун ачуу</span>
+                    </a>
+                </div>
+            </section>
+        </main>
+
+        <div id="footer-slot"></div>
+    </div>
+
+    
+    <script src="/js/common.js"></script>
+    <script src="/js/mobile.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            initLayout({lang: "ky"});
+            initLangSwitcher();
+            initMobile({lang: "ky"});
+        });
+    </script>
+</body>
+
+</html>
